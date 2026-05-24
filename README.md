@@ -7,9 +7,9 @@ transcript assembly and quantification tool for RNA-seq alignments.
 
 - name: `stringtie`
 - command: `taf-stringtie`
-- version: `3.0.3-r1`
+- version: `3.0.3-r2`
 - kind: `tool`
-- image: `ghcr.io/taffish/stringtie:3.0.3-r1`
+- image: `ghcr.io/taffish/stringtie:3.0.3-r2`
 - upstream: StringTie `3.0.3`
 - runtime version: `3.0.3`
 - default command: `stringtie`
@@ -159,6 +159,10 @@ separate app or flow if needed.
 The smoke tests validate representative local runs on upstream test BAM/GFF
 fixtures. They do not replace full biological validation on large RNA-seq
 projects, remote CRAM/URL access testing, or aligner/index preparation.
+
+## License Boundary
+
+The TAFFISH app packaging files are licensed under Apache-2.0. The packaged upstream StringTie software is covered by: MIT with bundled third-party source components in the offline package. Bundled third-party components, datasets, models, and external resources keep their own license terms.
 
 ## License And Citation
 

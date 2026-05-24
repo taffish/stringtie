@@ -1,4 +1,4 @@
-taf-stringtie 3.0.3-r1
+taf-stringtie 3.0.3-r2
 
 StringTie assembles and quantifies RNA-seq transcripts from coordinate-sorted
 SAM/BAM/CRAM alignments. This app defaults to upstream stringtie and also
@@ -78,6 +78,12 @@ Platform:
   Native image builds are linux/amd64 only. The wrapper embeds Docker/Podman
   --platform linux/amd64 so arm64 hosts with container emulation can run the
   amd64 image. This is not native linux/arm64 support.
+
+License:
+  TAFFISH app packaging: Apache-2.0.
+  Upstream software: MIT with bundled third-party source components in the offline package.
+  Bundled components, data, models, and external resources keep their
+  own license terms.
 
 Boundaries:
   This core image does not bundle HISAT2, STAR, minimap2, GMAP, samtools, or
