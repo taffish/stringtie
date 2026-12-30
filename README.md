@@ -8,6 +8,10 @@ StringTie reconstructs transcripts and estimates their abundance from coordinate
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+**StringTie 3.0.3** provides `stringtie` for transcript assembly and quantification from coordinate-sorted alignments. Select `prepDE.py3` after the launcher for count matrices. The alias `prepDE.py` runs the same Python 3 script. This Linux amd64 image excludes read aligners, SAMtools and the optional SuperReads module.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
