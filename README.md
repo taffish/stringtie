@@ -8,7 +8,7 @@ StringTie is developed by the [StringTie project](https://ccb.jhu.edu/software/s
 
 **TAFFISH Tool** · `stringtie` · `3.0.3-r2`
 
-📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/stringtie/3.0.3-r2/).\
+📖 **Usage guide** — See how to install and use this version on [TAFFISH Hub](https://taffish.github.io/en/apps/stringtie/3.0.3-r2/).\
 📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/stringtie) and [GHCR](https://github.com/taffish/stringtie/pkgs/container/stringtie).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
