@@ -2,9 +2,14 @@
 
 StringTie reconstructs transcripts and estimates their abundance from coordinate-sorted RNA-seq alignments.
 
-> If you use TAFFISH in your research, please [cite the TAFFISH paper](https://doi.org/10.1093/bioinformatics/btag825).
+StringTie is developed by the [StringTie project](https://ccb.jhu.edu/software/stringtie/). [TAFFISH](https://taffish.com) maintains this package and its container images.
 
-**TAFFISH Tool** · `stringtie` · `3.0.3-r2` · [Upstream](https://ccb.jhu.edu/software/stringtie/) · [TAFFISH Hub](https://taffish.github.io/en/apps/stringtie/3.0.3-r2/)
+> If you find TAFFISH useful in your research, please [cite our paper](https://doi.org/10.1093/bioinformatics/btag825).
+
+**TAFFISH Tool** · `stringtie` · `3.0.3-r2`
+
+📖 **Documentation** — Find installation instructions and package help on [TAFFISH Hub](https://taffish.github.io/en/apps/stringtie/3.0.3-r2/).\
+📦 **Container images** — Available on [Docker Hub](https://hub.docker.com/r/taffish/stringtie) and [GHCR](https://github.com/taffish/stringtie/pkgs/container/stringtie).
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
